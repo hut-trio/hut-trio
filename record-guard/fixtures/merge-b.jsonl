@@ -1,0 +1,4 @@
+{"seq":2,"ts":1700000001000,"from":"bob","text":"a2","mid":"a2"}
+{"seq":3,"ts":1700000002000,"from":"carol","text":"a3","mid":"a3"}
+{"seq":2,"ts":1700000009000,"from":"dave","text":"b2-conflict","mid":"b2"}
+{"seq":4,"ts":1700000003000,"from":"erin","text":"b4","mid":"b4"}

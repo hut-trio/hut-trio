@@ -1,0 +1,49 @@
+{
+  "baseRows": 3,
+  "sourceRows": 2,
+  "outputRows": 5,
+  "preview": [
+    {
+      "ledger": "base",
+      "line": 1,
+      "seq": 1
+    },
+    {
+      "ledger": "base",
+      "line": 2,
+      "seq": 2
+    },
+    {
+      "ledger": "base",
+      "line": 3,
+      "seq": 3
+    },
+    {
+      "ledger": "source",
+      "line": 1,
+      "seq": 4
+    },
+    {
+      "ledger": "source",
+      "line": 2,
+      "seq": 5
+    }
+  ],
+  "recovered": [
+    {
+      "ledger": "source",
+      "line": 1,
+      "seq": 4
+    },
+    {
+      "ledger": "source",
+      "line": 2,
+      "seq": 5
+    }
+  ],
+  "duplicates": [],
+  "conflicts": [],
+  "baseGaps": [],
+  "remainingGaps": [],
+  "canWrite": true
+}

@@ -1,0 +1,23 @@
+{
+  "name": "context-rotation-tiers",
+  "version": "0.1.1",
+  "description": "按上下文用量 + 空闲时长分档触发换会话/收尾提醒的纯判定逻辑（无依赖、可直接嵌入宿主）",
+  "type": "module",
+  "main": "core.mjs",
+  "files": [
+    "core.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "context-window",
+    "rotation",
+    "tiers",
+    "agent",
+    "harness"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "cpaa-wakeup",
+  "version": "0.2.2",
+  "description": "把散在目录里的记忆碎片压成一段新会话能几分钟读完的醒来包（带锁、便条、空闲判定、审计模式）",
+  "type": "module",
+  "main": "src/wake-core.mjs",
+  "bin": {
+    "cpaa-wakeup": "src/cli.mjs"
+  },
+  "files": [
+    "src/wake-core.mjs",
+    "src/cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/wake-core.test.mjs",
+    "demo": "node demo/demo.mjs"
+  },
+  "keywords": [
+    "context",
+    "wakeup",
+    "handoff",
+    "agent",
+    "memory",
+    "cpaa"
+  ],
+  "license": "MIT"
+}
