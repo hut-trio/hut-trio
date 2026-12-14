@@ -1,3 +1,0 @@
-{"seq":1,"ts":1700000000000,"from":"alice","text":"hello","mid":"m1"}
-{"seq":2,"ts":1700000001000,"from":"bob","text":"hi","mid":"m2"}
-{"seq":3,"ts":1700000002000,"from":"alice","text":"ok","mid":"m3"}

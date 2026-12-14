@@ -1,7 +1,0 @@
-{"seq":1,"ts":1700000000000,"from":"alice","text":"hello","mid":"m1"}
-{"seq":2,"ts":1700000001000,"from":"bob","text":"hi","mid":"m2"}
-{"seq":2,"ts":1700000001500,"from":"bob","text":"dup seq","mid":"m9"}
-{"seq":5,"ts":1700000000500,"from":"carol","text":"时间倒退","mid":"m3"}
-{"seq":6,"ts":1700000003000,"from":"alice","text":"","mid":"m4"}
-not json at all
-{"seq":7,"ts":1700000004000,"from":"dave","text":"重复 mid","mid":"m3"}

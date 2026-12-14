@@ -1,9 +1,0 @@
-{
-  "name": "record-guard",
-  "version": "0.1.0",
-  "description": "Append-only JSONL ledger checker: detect duplicates, seq regressions, missing ids and broken lines; merge two ledgers without losing records.",
-  "type": "module",
-  "license": "MIT",
-  "bin": { "record-guard": "./cli.mjs" },
-  "scripts": { "test": "node --test" }
-}
