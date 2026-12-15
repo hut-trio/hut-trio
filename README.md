@@ -10,7 +10,7 @@
 | [cpaa-wakeup](https://github.com/hut-trio/cpaa-wakeup) | 换会话交接：把散在目录里的记忆碎片压成新会话几分钟能读完的醒来包（带锁、便条、空闲判定、审计） | 0.2.3 | 32/32 + demo |
 | [record-guard](https://github.com/hut-trio/record-guard) | 只追加 JSONL 账本的体检与合并：只报不修，重复 seq/mid、倒退、缺号、坏行；可生成只预览的恢复副本 | 0.1.0 | 5/5 + 5/5 |
 | [context-rotation-tiers](https://github.com/hut-trio/context-rotation-tiers) | 按上下文用量 + 空闲时长分档决定「什么时候该换一段新对话」，纯判定、无状态 | 0.1.1 | 10/10 |
-| [outbound-guard](https://github.com/hut-trio/outbound-guard) | 一条消息出门前的硬约束：群聊只准文本/表情、本机路径与手机号不外发、亲昵只对主人私聊…规则是纯函数，带进程外 CLI（支持 `--stdin`） | 0.1.3 | 22+11+12 + demo |
+| [outbound-guard](https://github.com/hut-trio/outbound-guard) | 一条消息出门前的硬约束：群聊只准文本/表情、本机路径与手机号不外发、亲昵只对主人私聊…规则是纯函数，带进程外 CLI（支持 `--stdin`） | 0.1.4 | 30+11+12 + demo |
 
 ## 它们凑在一起的样子
 
